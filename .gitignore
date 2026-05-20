@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+*.egg-info/
+dist/
+.DS_Store
+uploads/
+
+venv/
+env/
+.env
+byte vision key.json
+__pycache__/
+node_modules/
